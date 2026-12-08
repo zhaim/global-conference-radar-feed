@@ -3,69 +3,8 @@ VERSION:2.0
 PRODID:-//Global Conference Radar//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
-UID:neurips-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261214
-SUMMARY:[Sydney / Atlanta / Paris] NeurIPS 2026
-LOCATION:Multi-site: Sydney main conference\; Atlanta and Paris satellite e
- vents\, Sydney / Atlanta / Paris\, Australia / United States / France
-URL:https://neurips.cc/register
-DESCRIPTION:活动详情: https://neurips.cc/\n报名/RSVP: https://neurips
- .cc/register\n活动时间（已核验）: Sydney: Dec 6–12\; Atlanta an
- d Paris satellites: Dec 9–13\n时间来源: https://neurips.cc/Conferenc
- es/2026/Dates
-END:VEVENT
-BEGIN:VEVENT
-UID:belle-ai-founders-investors-holiday-2026-12-06@global-conference-radar
-DTSTAMP:20261206T231801Z
-DTSTART;VALUE=DATE:20261206
-DTEND;VALUE=DATE:20261207
-SUMMARY:[Bellevue] Seattle AI Power Holiday Evening — Founders\, Funders
-  & Fortune 500 Leaders
-LOCATION:Mirra\, Lincoln South Tower\, 500 Bellevue Way NE Suite 310\, Bell
- evue\, WA 98004\, Bellevue\, United States
-URL:https://luma.com/edixsj8w
-DESCRIPTION:活动详情 / 报名入口: https://luma.com/edixsj8w\n活动
- 时间（已核验）: 6:00–10:00 PM PT (GeekWire event listing\; confir
- m with organizer)\n时间来源: https://www.geekwire.com/calendar-event/a
- i-founders-investors-christmas-party-2026/
-END:VEVENT
-BEGIN:VEVENT
-UID:gitex-global-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261212
-SUMMARY:[Dubai] GITEX GLOBAL 2026
-LOCATION:Dubai Exhibition Centre at Expo City Dubai\, Dubai\, United Arab E
- mirates
-URL:https://visit.gitex.com/?utm_campaign=GG2026&utm_medium=homepage&utm_so
- urce=website&sub_event=GLOBAL
-DESCRIPTION:活动详情: https://www.gitex.com/\n报名/RSVP: https://visi
- t.gitex.com/?utm_campaign=GG2026&utm_medium=homepage&utm_source=website&su
- b_event=GLOBAL\n活动时间（已核验）: Summit: 9:30 AM–5:00 PM\; e
- xpo: 10:00 AM–5:00 PM\; conference: 11:00 AM–4:00 PM (local hours\; da
- y-specific schedule not listed)\n时间来源: https://www.gitex.com/plan-
- your-visit-2026
-END:VEVENT
-BEGIN:VEVENT
-UID:gravitational-first-citizens-founder-lunch-seattle-2026@global-conferen
- ce-radar
-DTSTAMP:20261206T231801Z
-DTSTART;VALUE=DATE:20261207
-DTEND;VALUE=DATE:20261208
-SUMMARY:[Seattle] Gravitational Ventures + First Citizens Lunch for Tech Le
- aders\, Founders\, and Investors
-LOCATION:Seattle\; current Luma page says address shown after registration\
- , Seattle\, United States
-URL:https://luma.com/di4skd6o
-DESCRIPTION:活动详情 / 报名入口: https://luma.com/di4skd6o\n活动
- 时间（已核验）: Date and time unconfirmed: independent listings con
- flict (Dec 1 vs Dec 7)\; check organizer's RSVP page.
-END:VEVENT
-BEGIN:VEVENT
 UID:aaif-real-world-agents-livestream-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[线上] Building\, Securing\, and Scaling Real-World Agents
@@ -78,7 +17,7 @@ DESCRIPTION:活动详情 / 报名入口: https://home.mlops.community/publi
 END:VEVENT
 BEGIN:VEVENT
 UID:founder-institute-ai-fundraising-ama-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261208
 DTEND;VALUE=DATE:20261209
 SUMMARY:[线上] How to Fund Your AI Startup: Ask an Investor Anything
@@ -92,7 +31,7 @@ DESCRIPTION:活动详情 / 报名入口: https://fi.co/event/how-to-fund-yo
 END:VEVENT
 BEGIN:VEVENT
 UID:astra-ai-pitch-seattle-2026-12-09@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261209
 DTEND;VALUE=DATE:20261210
 SUMMARY:[Seattle] AI Startup Pitch & Investor Networking Seattle
@@ -105,8 +44,19 @@ DESCRIPTION:活动详情 / 报名入口: https://www.eventbrite.com/e/ai-st
  ltiple dates\, verify selected occurrence before purchase
 END:VEVENT
 BEGIN:VEVENT
+UID:clarify-horizons-seattle-2026@global-conference-radar
+DTSTAMP:20261208T054300Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+SUMMARY:[Seattle] Clarify Horizons GTM Conference
+LOCATION:Bell Harbor Conference Center\, Seattle\, United States
+URL:https://www.clarify.ai/horizons
+DESCRIPTION:活动详情 / 报名入口: https://www.clarify.ai/horizons\n
+ 活动时间（已核验）: 9 AM arrival\; 5 PM happy hour\; Pacific
+END:VEVENT
+BEGIN:VEVENT
 UID:agentic-observability-bellevue-dec-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[Bellevue] Agentic + AI Observability Meetup Seattle - December
@@ -120,7 +70,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:9zero-investor-fireside-jordan-baker-mack-hopen-2026@global-conference-
  radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[Seattle] Investor Fireside Chat - Jordan Baker and Mack Hopen
@@ -133,7 +83,7 @@ DESCRIPTION:活动详情 / 报名入口: https://luma.com/6mj8g7if\n活动
 END:VEVENT
 BEGIN:VEVENT
 UID:b4sf-startup-pitch-night-3-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[San Francisco] Startup Pitch Night SF 3 - B4SF
@@ -145,7 +95,7 @@ DESCRIPTION:活动详情 / 报名入口: https://luma.com/b4sf_03\n活动
 END:VEVENT
 BEGIN:VEVENT
 UID:founder-institute-harry-stebbings-2026@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20261210
 DTEND;VALUE=DATE:20261211
 SUMMARY:[线上] Venture Trailblazers featuring Harry Stebbings
@@ -158,8 +108,21 @@ DESCRIPTION:活动详情 / 报名入口: https://fi.co/event/venture-trailb
  firm timezone at registration.
 END:VEVENT
 BEGIN:VEVENT
+UID:earlyinvest-funding-working-session-2026-12-15@global-conference-radar
+DTSTAMP:20261208T054300Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+SUMMARY:[Seattle] Early-Stage Startup Funding Working Session
+LOCATION:Exact address provided after registration\, Seattle\, United State
+ s
+URL:https://luma.com/g77zvvdk
+DESCRIPTION:活动详情 / 报名入口: https://luma.com/g77zvvdk\n活动
+ 时间（已核验）: 2:00–3:45 PM Pacific per GeekWire\; verify with o
+ rganizer
+END:VEVENT
+BEGIN:VEVENT
 UID:tech-frontier-ces-silicon-valley-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270104
 DTEND;VALUE=DATE:20270114
 SUMMARY:[Las Vegas → Silicon Valley] Tech Frontier: CES 2027 + Silicon Va
@@ -170,16 +133,10 @@ URL:https://www.asherencounters.ai/program-ai-frontier.html
 DESCRIPTION:活动详情 / 报名入口: https://www.asherencounters.ai/pro
  gram-ai-frontier.html\n活动时间（已核验）: 10-day program\; indiv
  idual daily times not announced
-BEGIN:VALARM
-TRIGGER:-P28D
-ACTION:DISPLAY
-DESCRIPTION:4-week booking reminder: [Las Vegas → Silicon Valley] Tech Fr
- ontier: CES 2027 + Silicon Valley (Asher Encounters)
-END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ces-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270106
 DTEND;VALUE=DATE:20270110
 SUMMARY:[Las Vegas] CES 2027
@@ -202,7 +159,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:the-ai-frontier-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270127
 DTEND;VALUE=DATE:20270129
 SUMMARY:[Stanford] The AI Frontier 2027
@@ -217,7 +174,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-qatar-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270131
 DTEND;VALUE=DATE:20270204
 SUMMARY:[Doha] Web Summit Qatar 2027
@@ -232,7 +189,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:aaai-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270216
 DTEND;VALUE=DATE:20270224
 SUMMARY:[Montreal] AAAI-27
@@ -248,7 +205,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-barcelona-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270301
 DTEND;VALUE=DATE:20270305
 SUMMARY:[Barcelona] MWC Barcelona 2027
@@ -263,7 +220,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:humanx-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270308
 DTEND;VALUE=DATE:20270311
 SUMMARY:[Las Vegas] HumanX 2027
@@ -279,7 +236,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:nvidia-gtc-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270319
 SUMMARY:[San Jose] NVIDIA GTC 2027
@@ -295,7 +252,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:sxsw-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270315
 DTEND;VALUE=DATE:20270322
 SUMMARY:[Austin] SXSW Conference & Festivals 2027
@@ -312,7 +269,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:gitex-ai-latam-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270316
 DTEND;VALUE=DATE:20270318
 SUMMARY:[São Paulo] GITEX AI LATAM 2027
@@ -328,7 +285,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:optimized-ai-conference-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270331
 DTEND;VALUE=DATE:20270402
 SUMMARY:[Atlanta] Optimized AI Conference (OAI) 2027
@@ -345,7 +302,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:hannover-messe-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270405
 DTEND;VALUE=DATE:20270409
 SUMMARY:[Hannover] HANNOVER MESSE 2027
@@ -360,7 +317,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:google-cloud-next-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270413
 DTEND;VALUE=DATE:20270416
 SUMMARY:[Las Vegas] Google Cloud Next 2027
@@ -375,7 +332,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:auto-shanghai-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270503
 SUMMARY:[Shanghai] Auto Shanghai 2027
@@ -390,7 +347,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:agntcon-mcpcon-north-america-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270428
 DTEND;VALUE=DATE:20270430
 SUMMARY:[San Francisco] AGNTCon + MCPCon North America 2027
@@ -409,7 +366,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:saastr-annual-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270511
 DTEND;VALUE=DATE:20270513
 SUMMARY:[San Mateo] SaaStr AI Annual 2027
@@ -426,7 +383,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:agent-conference-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270517
 DTEND;VALUE=DATE:20270519
 SUMMARY:[New York] Agent Conference 2027
@@ -443,7 +400,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:icra-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270524
 DTEND;VALUE=DATE:20270529
 SUMMARY:[Seoul] IEEE ICRA 2027
@@ -458,7 +415,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-vancouver-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270525
 DTEND;VALUE=DATE:20270529
 SUMMARY:[Vancouver] Web Summit Vancouver 2027
@@ -474,7 +431,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:atxsg-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270526
 DTEND;VALUE=DATE:20270529
 SUMMARY:[Singapore] Asia Tech x Singapore 2027
@@ -489,7 +446,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:snowflake-summit-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270607
 DTEND;VALUE=DATE:20270611
 SUMMARY:[San Francisco] Snowflake Summit 27
@@ -504,7 +461,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-rio-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270614
 DTEND;VALUE=DATE:20270618
 SUMMARY:[Rio de Janeiro] Web Summit Rio 2027
@@ -520,7 +477,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:vivatech-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270616
 DTEND;VALUE=DATE:20270620
 SUMMARY:[Paris] Viva Technology 2027
@@ -535,7 +492,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:itu-ai-for-good-global-summit-geneva-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:[Geneva] AI for Good Global Summit 2027
@@ -553,7 +510,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:data-ai-summit-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270621
 DTEND;VALUE=DATE:20270625
 SUMMARY:[San Francisco] Databricks Data + AI Summit 2027
@@ -570,7 +527,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:mwc-shanghai-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270623
 DTEND;VALUE=DATE:20270626
 SUMMARY:[Shanghai] MWC Shanghai 2027
@@ -585,7 +542,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:ai-engineer-worlds-fair-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270629
 DTEND;VALUE=DATE:20270703
 SUMMARY:[San Francisco] AI Engineer World's Fair 2027
@@ -601,7 +558,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:rss-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270706
 DTEND;VALUE=DATE:20270712
 SUMMARY:[地点待公布] Robotics Science and Systems 2027
@@ -617,7 +574,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:berkeley-agentic-ai-summit-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20270820
 DTEND;VALUE=DATE:20270822
 SUMMARY:[San Francisco] Agentic AI Summit 2027
@@ -634,7 +591,7 @@ END:VALARM
 END:VEVENT
 BEGIN:VEVENT
 UID:web-summit-lisbon-2027@global-conference-radar
-DTSTAMP:20261206T231801Z
+DTSTAMP:20261208T054300Z
 DTSTART;VALUE=DATE:20271108
 DTEND;VALUE=DATE:20271112
 SUMMARY:[Lisbon] Web Summit Lisbon 2027
